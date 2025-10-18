@@ -1,7 +1,7 @@
-##API 명세서
+## API 명세서
 - SwaggerHub: https://app.swaggerhub.com/apis/none-fa9/Todo_List/1.0.0#/
 
-##백엔드 라우터 구조
+## 백엔드 라우터 구조
 | 기능 | Method | 경로 | 설명 |
 |------|---------|------|------|
 | 회원가입 | POST | `/api/auth/signup` | 새 사용자 등록 |
