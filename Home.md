@@ -1,4 +1,4 @@
-https://github.com/Code-spark-dev/todo_list/wiki/_new* 프로젝트명 : TODO_LIST
+* 프로젝트명 : TODO_LIST
 * 개발 목표 : 할 일 관리가 가능한 간단한 투두리스트 웹앱
 * 개발 참여 : 김주영(리드), 공한나, 심효진
 
